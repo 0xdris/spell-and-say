@@ -1,0 +1,32 @@
+{
+  "band": "independent",
+  "status": "draft - meanings written from general knowledge; teacher to approve",
+  "words": [
+    { "word": "beautiful", "classes": ["P4"], "meaning": "pleasing to look at or hear", "acceptableMeanings": ["pleasing", "lovely", "very pretty"], "exampleSentence": "The flowers in the garden are beautiful." },
+    { "word": "believe", "classes": ["P4"], "meaning": "to accept that something is true", "acceptableMeanings": ["accept as true", "trust that it is true", "think it is true"], "exampleSentence": "I believe that honesty is important." },
+    { "word": "different", "classes": ["P4"], "meaning": "not the same as something else", "acceptableMeanings": ["not the same", "unlike", "other"], "exampleSentence": "Her answer was different from mine." },
+    { "word": "favourite", "classes": ["P4"], "meaning": "liked more than others", "acceptableMeanings": ["most liked", "preferred", "best liked"], "exampleSentence": "Mango is my favourite fruit." },
+    { "word": "guard", "classes": ["P4"], "meaning": "to protect, or a person who protects", "acceptableMeanings": ["protect", "protector", "keep safe"], "exampleSentence": "The guard stands at the gate all night." },
+    { "word": "height", "classes": ["P4"], "meaning": "how tall something is", "acceptableMeanings": ["how tall", "tallness", "how high"], "exampleSentence": "The height of the tree surprised us." },
+    { "word": "island", "classes": ["P4"], "meaning": "land surrounded by water", "acceptableMeanings": ["land surrounded by water", "land in the sea"], "exampleSentence": "We took a boat to the island." },
+    { "word": "country", "classes": ["P4"], "meaning": "a nation with its own government", "acceptableMeanings": ["nation", "land with its own government", "state"], "exampleSentence": "Nigeria is a large country in Africa." },
+
+    { "word": "necessary", "classes": ["P5"], "meaning": "needed or required", "acceptableMeanings": ["needed", "required", "essential"], "exampleSentence": "It is necessary to wear a seat belt." },
+    { "word": "accommodate", "classes": ["P5"], "meaning": "to provide space or room for someone", "acceptableMeanings": ["provide room for", "make space for", "house"], "exampleSentence": "The hall can accommodate two hundred guests." },
+    { "word": "ancestor", "classes": ["P5"], "meaning": "a family member from long ago", "acceptableMeanings": ["forefather", "relative from the past", "forebear"], "exampleSentence": "Our ancestor farmed this land long ago." },
+    { "word": "behaviour", "classes": ["P5"], "meaning": "the way a person acts", "acceptableMeanings": ["conduct", "way of acting", "manners"], "exampleSentence": "Good behaviour in class earns praise." },
+    { "word": "commitment", "classes": ["P5"], "meaning": "a promise to do something", "acceptableMeanings": ["promise", "dedication", "pledge"], "exampleSentence": "She made a commitment to finish the project." },
+    { "word": "environment", "classes": ["P5"], "meaning": "the surroundings in which people and animals live", "acceptableMeanings": ["surroundings", "nature around us", "conditions around living things"], "exampleSentence": "We must protect the environment for future generations." },
+    { "word": "dilemma", "classes": ["P5"], "meaning": "a hard choice between two options", "acceptableMeanings": ["difficult choice", "tough decision", "problem with no easy answer"], "exampleSentence": "He faced a dilemma: study or play." },
+    { "word": "government", "classes": ["P5"], "meaning": "the group that runs a country", "acceptableMeanings": ["those who rule a country", "the ruling body", "administration"], "exampleSentence": "The government built new schools this year." },
+
+    { "word": "privilege", "classes": ["P6"], "meaning": "a special right or advantage", "acceptableMeanings": ["special right", "advantage", "honour"], "exampleSentence": "It is a privilege to represent our school." },
+    { "word": "rhythm", "classes": ["P6"], "meaning": "a regular pattern of beats or sounds", "acceptableMeanings": ["beat", "pattern of sounds", "regular pattern"], "exampleSentence": "The drummer kept a steady rhythm." },
+    { "word": "sincerely", "classes": ["P6"], "meaning": "in an honest, genuine way", "acceptableMeanings": ["honestly", "genuinely", "truthfully"], "exampleSentence": "I thank you sincerely for your help." },
+    { "word": "mischievous", "classes": ["P6"], "meaning": "playfully causing small trouble", "acceptableMeanings": ["naughty", "playful", "troublesome"], "exampleSentence": "The mischievous boy hid his sister's shoes." },
+    { "word": "assistant", "classes": ["P6"], "meaning": "a person who helps another", "acceptableMeanings": ["helper", "aide", "person who helps"], "exampleSentence": "The head teacher's assistant called the register." },
+    { "word": "awkward", "classes": ["P6"], "meaning": "uncomfortable or clumsy", "acceptableMeanings": ["clumsy", "uncomfortable", "embarrassing"], "exampleSentence": "The silence in the room felt awkward." },
+    { "word": "guarantee", "classes": ["P6"], "meaning": "a promise that something will happen or be good", "acceptableMeanings": ["promise", "assurance", "warranty"], "exampleSentence": "The shop gave a guarantee for one year." },
+    { "word": "twelfth", "classes": ["P6"], "meaning": "coming after the eleventh", "acceptableMeanings": ["12th", "number twelve in order"], "exampleSentence": "December is the twelfth month of the year." }
+  ]
+}

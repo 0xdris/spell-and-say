@@ -1,0 +1,20 @@
+{
+  "band": "flexible",
+  "status": "draft - meanings and sentences written from general knowledge; teacher to check",
+  "words": [
+    { "word": "ship", "classes": ["P2", "P3"], "focus": "sh", "meaning": "a large boat for travelling on the sea", "acceptableMeanings": ["large boat", "vessel", "boat for the sea"], "exampleSentence": "The ship sails on the sea." },
+    { "word": "chop", "classes": ["P2", "P3"], "focus": "ch", "meaning": "to cut into pieces with a knife", "acceptableMeanings": ["cut", "cut into pieces", "hack"], "exampleSentence": "Mum will chop the onions." },
+    { "word": "that", "classes": ["P2", "P3"], "focus": "th", "meaning": "the word used to point at something", "acceptableMeanings": ["pointing word", "used to point", "the one over there"], "exampleSentence": "I like that red bag." },
+    { "word": "when", "classes": ["P2", "P3"], "focus": "wh", "meaning": "at what time, or at the time that", "acceptableMeanings": ["at what time", "what time", "at the time that"], "exampleSentence": "I will play when I finish." },
+    { "word": "black", "classes": ["P2", "P3"], "focus": "bl blend", "meaning": "the darkest colour, like the night", "acceptableMeanings": ["darkest colour", "very dark colour", "colour of the night"], "exampleSentence": "The black cat is sleeping." },
+    { "word": "stop", "classes": ["P2", "P3"], "focus": "st blend", "meaning": "to end a movement or an activity", "acceptableMeanings": ["end", "halt", "come to a stop", "cease"], "exampleSentence": "Please stop at the gate." },
+    { "word": "clap", "classes": ["P2", "P3"], "focus": "cl blend", "meaning": "to hit your hands together to make a sound", "acceptableMeanings": ["hit hands together", "applaud", "bang hands"], "exampleSentence": "We clap when we sing." },
+    { "word": "brush", "classes": ["P2", "P3"], "focus": "br + sh", "meaning": "a tool with bristles for cleaning or painting", "acceptableMeanings": ["tool with bristles", "cleaning tool", "painting tool"], "exampleSentence": "I brush my teeth every morning." },
+    { "word": "thick", "classes": ["P2", "P3"], "focus": "th + ck", "meaning": "wide from one side to the other, not thin", "acceptableMeanings": ["not thin", "wide", "big across"], "exampleSentence": "The book is very thick." },
+    { "word": "plant", "classes": ["P2", "P3"], "focus": "pl blend", "meaning": "a living thing that grows in soil", "acceptableMeanings": ["living thing that grows", "a growing thing", "flower or tree"], "exampleSentence": "We water the plant every day." },
+    { "word": "drum", "classes": ["P2", "P3"], "focus": "dr blend", "meaning": "a round instrument you hit to make a beat", "acceptableMeanings": ["instrument you hit", "beat instrument", "percussion"], "exampleSentence": "He plays the drum in the band." },
+    { "word": "night", "classes": ["P2", "P3"], "focus": "silent gh", "meaning": "the dark time when the sun is down", "acceptableMeanings": ["dark time", "when it is dark", "after sunset"], "exampleSentence": "The stars shine at night." },
+    { "word": "rain", "classes": ["P2", "P3"], "focus": "ai vowel team", "meaning": "water that falls from the clouds", "acceptableMeanings": ["water from clouds", "falling water", "drops of water"], "exampleSentence": "The rain fell all afternoon." },
+    { "word": "boat", "classes": ["P2", "P3"], "focus": "oa vowel team", "meaning": "a small vehicle that travels on water", "acceptableMeanings": ["vehicle on water", "small ship", "craft on water"], "exampleSentence": "The boat floats on the lake." }
+  ]
+}

@@ -1,0 +1,162 @@
+/* Large touch targets and high contrast, for small fingers and bright sunlight.
+   Minimum tap size is 48px, the usual guidance for touch. */
+:root {
+  --ink: #1d2b24;
+  --paper: #fdf8ef;
+  --green: #2f7d5b;
+  --green-dark: #1f5c42;
+  --red: #b3261e;
+  --card: #ffffff;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.app { max-width: 480px; margin: 0 auto; padding: 0 16px 32px; min-height: 100vh; }
+header { padding: 20px 0 8px; text-align: center; }
+h1 { margin: 0; font-size: 1.6rem; color: var(--green-dark); }
+h2 { margin-top: 0; }
+
+button {
+  min-height: 48px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 12px;
+  background: var(--green);
+  color: #fff;
+  font-size: 1.05rem;
+  cursor: pointer;
+}
+button.secondary { background: #e7efe9; color: var(--green-dark); }
+button.wide { width: 100%; margin-top: 8px; }
+button:disabled { opacity: 0.5; cursor: default; }
+
+.card {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 16px;
+  margin: 12px 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.pupil { display: flex; align-items: center; gap: 12px; }
+.pupil-info { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.pupil-info span { font-size: 0.9rem; color: #4a5d52; }
+
+label { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; font-weight: 600; }
+input, select {
+  min-height: 48px;
+  padding: 0 12px;
+  border: 2px solid #cdd9d1;
+  border-radius: 10px;
+  font-size: 1.05rem;
+}
+fieldset { border: none; padding: 0; margin: 0 0 12px; }
+legend { font-weight: 600; margin-bottom: 8px; }
+
+.avatar-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.avatar-choice {
+  background: #f3f6f4;
+  color: inherit;
+  padding: 4px;
+  border: 3px solid transparent;
+}
+.avatar-choice.selected { border-color: var(--green); background: #e0f0e8; }
+.avatar { display: inline-flex; align-items: center; justify-content: center; }
+
+.row { display: flex; gap: 8px; justify-content: flex-end; }
+.error { color: var(--red); font-weight: 600; }
+
+.practice .progress { color: #4a5d52; margin: 0 0 8px; font-size: 0.9rem; }
+.prompt { font-size: 1.2rem; margin: 8px 0; }
+.answer {
+  min-height: 64px;
+  margin: 12px 0;
+  padding: 12px;
+  border: 2px dashed var(--green);
+  border-radius: 12px;
+  font-size: 1.8rem;
+  letter-spacing: 0.1em;
+  text-align: center;
+  word-break: break-word;
+}
+.feedback { padding: 12px; border-radius: 12px; margin-bottom: 12px; }
+.feedback.good { background: #e0f0e8; }
+.feedback.bad { background: #fbe9e7; }
+.feedback p { margin: 6px 0; }
+.wrong-letter { color: var(--red); font-weight: 700; text-decoration: underline; }
+.tip { display: block; margin-top: 4px; }
+.model { font-style: italic; }
+
+.keyboard { display: flex; flex-direction: column; gap: 6px; margin: 12px 0; user-select: none; }
+.kb-row { display: flex; justify-content: center; gap: 5px; }
+.kb-key {
+  flex: 1;
+  max-width: 44px;
+  min-height: 48px;
+  padding: 0;
+  background: #fff;
+  color: var(--ink);
+  border: 2px solid #cdd9d1;
+  text-transform: lowercase;
+  font-size: 1.15rem;
+}
+.kb-key.kb-wide { max-width: none; flex: 1.5; background: #e7efe9; }
+.kb-key.kb-enter { background: var(--green); color: #fff; flex: 2.5; }
+
+/* Fun layer: small, quick motion so it feels rewarding without being distracting. */
+.session-bar { display: flex; justify-content: space-between; font-weight: 700; color: var(--green-dark); margin-bottom: 8px; }
+.mascot { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.bubble {
+  flex: 1;
+  background: #fff7d6;
+  border-radius: 16px;
+  padding: 10px 14px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  animation: bob 0.4s ease-out;
+}
+.answer.pop { animation: pop 0.5s ease-out; border-style: solid; background: #e0f0e8; }
+.letters .wrong-letter { font-size: 1.4rem; }
+.tip { display: block; margin-top: 6px; font-weight: 600; }
+.celebrate { text-align: center; }
+.celebrate .avatar { animation: bob 0.6s ease-in-out infinite alternate; }
+
+@keyframes pop { 0% { transform: scale(0.9); } 60% { transform: scale(1.08); } 100% { transform: scale(1); } }
+@keyframes bob { from { transform: translateY(6px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .bubble, .answer.pop, .celebrate .avatar { animation: none; }
+}
+
+/* Star Forest, stickers and guardian view */
+.pupil-actions { display: flex; flex-direction: column; gap: 6px; }
+.pupil-actions button { min-height: 40px; font-size: 0.95rem; padding: 0 12px; }
+.word-emoji { font-size: 5rem; text-align: center; line-height: 1.2; margin: 4px 0; }
+.hint { color: #4a5d52; font-size: 0.95rem; }
+.area-grid, .sticker-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 12px 0; }
+.sticker-grid { grid-template-columns: repeat(4, 1fr); }
+.area, .sticker { background: #f3f6f4; border-radius: 14px; padding: 10px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+.area.open { background: #e0f0e8; }
+.area.locked, .sticker.locked { opacity: 0.6; }
+.area-glyph { font-size: 2rem; }
+.sticker-lock { font-size: 1.6rem; }
+.sticker-label { font-size: 0.75rem; color: #4a5d52; }
+.stats { padding-left: 18px; margin: 8px 0; }
+.guardian-card p { margin: 6px 0; }
+
+/* Pronunciation, PIN, consent and privacy */
+.row.wrap { flex-wrap: wrap; justify-content: center; margin: 10px 0; }
+button.stop { background: var(--red); }
+button.danger { background: var(--red); }
+.parent-hint { background: #eef4ff; border-radius: 12px; padding: 10px 12px; margin: 0 0 8px; font-size: 0.95rem; }
+.pronounce { text-align: center; }
+.playback { margin: 10px 0; }
+.playback audio { width: 100%; }
+.consent { flex-direction: row; align-items: flex-start; gap: 10px; font-weight: 500; }
+.consent input { min-height: 24px; min-width: 24px; margin-top: 2px; }
+.privacy h3 { margin: 16px 0 6px; color: var(--green-dark); }
+.privacy ul { padding-left: 20px; }
+.privacy p, .privacy li { line-height: 1.5; }

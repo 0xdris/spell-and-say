@@ -1,0 +1,21 @@
+{
+  "band": "guided",
+  "status": "draft - check against the pupil's school scheme",
+  "words": [
+    { "word": "cat", "classes": ["KG", "P1"], "emoji": "🐱", "exampleSentence": "The cat sat on the mat." },
+    { "word": "dog", "classes": ["KG", "P1"], "emoji": "🐶", "exampleSentence": "The dog can run fast." },
+    { "word": "sun", "classes": ["KG", "P1"], "emoji": "☀️", "exampleSentence": "The sun is hot today." },
+    { "word": "hat", "classes": ["KG", "P1"], "emoji": "🎩", "exampleSentence": "I wear a hat in the sun." },
+    { "word": "cup", "classes": ["KG", "P1"], "emoji": "🥤", "exampleSentence": "I drink water from a cup." },
+    { "word": "bed", "classes": ["KG", "P1"], "emoji": "🛏️", "exampleSentence": "I sleep in my bed." },
+    { "word": "red", "classes": ["KG", "P1"], "emoji": "🔴", "exampleSentence": "The apple is red." },
+    { "word": "big", "classes": ["KG", "P1"], "emoji": "🐘", "exampleSentence": "The elephant is big." },
+    { "word": "pen", "classes": ["KG", "P1"], "emoji": "🖊️", "exampleSentence": "I write with a pen." },
+    { "word": "bus", "classes": ["KG", "P1"], "emoji": "🚌", "exampleSentence": "We ride the bus to school." },
+    { "word": "fish", "classes": ["KG", "P1"], "emoji": "🐟", "exampleSentence": "The fish swims in the water." },
+    { "word": "frog", "classes": ["KG", "P1"], "emoji": "🐸", "exampleSentence": "The frog jumps in the pond." },
+    { "word": "the", "classes": ["KG", "P1"], "sightWord": true, "exampleSentence": "I see the moon at night." },
+    { "word": "and", "classes": ["KG", "P1"], "sightWord": true, "exampleSentence": "I like bread and milk." },
+    { "word": "is", "classes": ["KG", "P1"], "sightWord": true, "exampleSentence": "The sky is blue." }
+  ]
+}

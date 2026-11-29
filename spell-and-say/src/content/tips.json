@@ -1,0 +1,41 @@
+{
+  "status": "draft - teacher to check wording for each class",
+  "patterns": [
+    {
+      "id": "double_missing",
+      "detect": "The correct word has a doubled letter that the typed word lacks.",
+      "tip": "Look for a double letter in the middle. Say the word slowly and hear the letter twice.",
+      "tipKg": "Listen again. Some letters are written twice."
+    },
+    {
+      "id": "double_extra",
+      "detect": "The typed word has a doubled letter the correct word does not.",
+      "tip": "This letter is written once. Say the word slowly and check each letter.",
+      "tipKg": "Only one of that letter is needed."
+    },
+    {
+      "id": "ie_ei",
+      "detect": "ie and ei are swapped.",
+      "tip": "Use i before e, except after c, as in receive. Check the word against this rule.",
+      "tipKg": "Look at the i and e again."
+    },
+    {
+      "id": "silent_e",
+      "detect": "The correct word ends in e and the typed word does not.",
+      "tip": "Many words end in a silent e that makes the vowel before it say its name, as in make and time.",
+      "tipKg": "This word ends with e."
+    },
+    {
+      "id": "ph_f",
+      "detect": "The correct word has ph where the typed word has f.",
+      "tip": "The ph spelling makes the f sound, as in phone and photo.",
+      "tipKg": "This sound is written with p and h together."
+    },
+    {
+      "id": "ance_ence",
+      "detect": "ance and ence are swapped.",
+      "tip": "Both endings sound the same. Think of the root word and check it, as in patience and independence.",
+      "tipKg": "Look at the end of the word again."
+    }
+  ]
+}
